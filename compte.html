@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Création compte étudiant</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f2f2f2;
+        }
+        section{
+            width: 60%;
+            margin: 40px auto;
+            background-color: white;
+            border: 1px solid;
+            border-radius: 5px;
+            padding: 20px;
+        }
+        h2{
+            text-align: center;
+            background-color: #e6e6e6;
+            padding: 10px;
+            margin-top: 0;
+        }
+        .infos{
+            color: red;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+        table{
+            width: 100%;
+        }
+        td{
+            padding: 8px;
+        }
+        input, select{
+            width: 95%;
+            padding: 8px;
+            border-radius: 4px;
+            border: 1px soli;
+        }
+        .captcha{
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            text-decoration: line-through;
+        }
+        .regen{
+            background-color: #5bc0de;
+            border: none;
+            color: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .button{
+            text-align: center;
+            margin-top: 20px;
+        }
+        .valider{
+            background-color: #5cb855;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .annuler{
+            background-color: #d9534f;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <section>
+        <h2> Création de votre d'accés </h2>
+        <div class="infos">
+            . Tous les champs sont obligatoires<br>
+            . Le mot de pass doit contenir 8 caractéres minimum avec un mélange de chiffres et de lettres.
+        </div>
+
+        <form>
+            <table>
+                <tr>
+                    <td> Type d'identifiant :</td>
+                    <td>
+                        <select required>
+                            <option value="> Sélectionnez le type de'identifiant </option>
+                            <option>Matricule</option>
+                            <option>Numéro étudiant</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Votre identifiant :</td>
+                    <td><input type="text" placeholder="Votre identifiant" required></td>
+                </tr>
+
+                <tr>
+                    <td>Nom :</td>
+                    <td><input type="text" placeholder="Nom de famille" required></td>
+                </tr>
+
+                <tr>
+                    <td>Prénoms :</td>
+                    <td><input type="text" placeholder="Prénoms" required></td>
+                </tr>
+
+                <tr>
+                    <td>Mot de passe :</td>
+                    <td><input type="password" placeholder="Créer un mot de passe" required></td>
+                       </tr>
+
+                <tr>
+                    <td>Confirmation du mot de passe :</td>
+                
+                    <td><input type="password" placeholder="Confirmer votre mot de passe" required></td>
+                </tr>
+
+                <tr>
+                    <td>E-mail personnel :</td>
+                    <td><input type="email" placeholder="E-mail personnel" required></td>
+                </tr>
+
+                <tr>
+                    <td>Captcha :</td>
+                    <td><input type="text" placeholder="Saisissez les caractéres ci-dessous" required></td>
+                </tr>
+
+                <tr>
+                    <td></td>
+                    <td class="captcha-zone">
+                        <button type="button"
+                        class="regen">Régénerer</button>
+                        <span
+                        class="captcha">X9G4W</span>
+                    </td>
+                </tr>
+            </table>
+
+            <div class="buttons"><button
+                class="valider">Valider</button>
+                <button type="reset"
+                class="annuler">Annuler</button> 
+            </div>
+        </form>
+    </section>
+    
+</body>
+</html>
